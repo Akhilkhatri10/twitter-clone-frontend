@@ -95,6 +95,7 @@ const CreatePost = () => {
             console.log(error);
         }
     };
+    
 
     const forYouHandler = () => {
         dispatch(getIsActive(true));
@@ -104,9 +105,9 @@ const CreatePost = () => {
         dispatch(getIsActive(false));
     }
 
-    if (!user || !profile) {
-        return <CreatePostSkeleton />;
-    }
+    // if (!user || !profile) {
+    //     return <CreatePostSkeleton />;
+    // }
 
     
     return (
